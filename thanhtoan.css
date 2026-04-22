@@ -1,0 +1,251 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        body {
+            background-color: #fafafa;
+            color: #333;
+            line-height: 1.6;
+        }
+        .header {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('hero.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 20px 40px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #8b2635;
+        }
+
+        .logo span {
+            color: #2c2c2c;
+        }
+
+        nav {
+            padding: 15px 50px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background-color: white;
+        }
+
+        #mainNav {
+            justify-content: center;
+            display: flex;
+        }
+
+        #mainNav .logo {
+            margin-right: 100px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #1a2b4c;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 500;
+            padding: 8px 16px;
+            display: block;
+        }
+
+        nav ul li a:hover {
+            color: #8b2635;
+        }
+
+        .hero {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h2 {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .payment-container {
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .payment-box {
+            background: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e0e0e0;
+        }
+
+        .payment-title {
+            color: #8b2635;
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 1.5rem;
+            border-bottom: 2px solid #8b2635;
+            padding-bottom: 10px;
+        }
+        .thanhtoan {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+
+        .hang {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+        .tong {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid #ddd;
+            font-weight: bold;
+            color: #8b2635;
+        }
+        .qr1 {
+            text-align: center;
+            margin: 25px 0;
+        }
+        .qr2 {
+            width: 180px;
+            height: 180px;
+            margin: 0 auto 15px;
+            background: #f0f0f0;
+            border: 1px solid #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 5px;
+        }
+        .qr3 {
+            font-size: 0.9rem;
+            color: #666;
+        }
+        .ttck {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .bank {
+            display: flex;
+            margin-bottom: 8px;
+        }
+        .bank-label {
+            width: 120px;
+            font-weight: bold;
+            color: #333;
+        }
+        .bank-value {
+            flex: 1;
+            color: #8b2635;
+        }
+        .payment-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 25px;
+        }
+        .btn {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            display: block;
+        }
+        .btn-primary {
+            background: #8b2635;
+            color: white;
+        }
+        .btn-secondary {
+            background: #f0f0f0;
+            color: #333;
+            border: 1px solid #ddd;
+        }
+        footer {
+            background-color: #ccc;
+            color: white;
+            padding: 30px 0 20px;
+            margin-top: 50px;
+        }
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 40px;
+        }
+        .footer-column {
+            flex: 1;
+            min-width: 250px;
+        }
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: #8b2635;
+        }
+        .footer-column span {
+            color: #1a2b4c;
+        }
+        .footer-column p,
+        .footer-column a {
+            color: #1a2b4c;
+            text-decoration: none;
+        }
+        @media (max-width: 768px) {
+            nav {
+                padding: 15px 20px;
+            }
+
+            #mainNav .logo {
+                margin-right: 20px;
+            }
+
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+
+            .payment-box {
+                padding: 20px;
+            }
+
+            .payment-actions {
+                flex-direction: column;
+            }
+        }
